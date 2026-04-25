@@ -1,0 +1,63 @@
+<!--FORMS-->
+
+<!--<input required>👉 Prevents empty submission, basic validation (real-world habit)-->
+<!--Labels must be connected to inputs-->
+
+<!--Missing name attributes (VERY IMPORTANT) <input type="email" name="email">👉 Without name, form data is NOT sent properly-->
+
+<!--<input type="radio">     choose one -->
+<!--<input type="date">       pick date -->
+<!--<input type="file">       upload -->
+
+
+<!--Label grouping (UX improvement)-->
+<!--Instead of:-->
+<!--<label>Select Gender</label>-->
+<!--✔ Use <fieldset> + <legend> (real-world standard):-->
+<!--    <fieldset>-->
+<!--        <legend>Select Gender</legend>-->
+<!--        ... -->
+<!--    </fieldset>-->
+
+<!--The HTML fieldset tag- tells browsers and assistive technologies that the grouped items are logically related, such as a set of radio buttons or sections for "Shipping Address" vs. "Billing Address"-->
+<!--The HTML legend tag serves as a caption or title for the <fieldset>-->
+
+
+
+<form name="Newsletter Sign-Up Form">
+    <label for="name">Name:</label>
+    <input  id="name" name="name" type="text"  placeholder="Enter your name" required>
+
+    <label for="email">Email:</label>
+    <input  id="email" type="email" name="email" placeholder="enter your email" required>
+
+    <label for="password">Password:</label>
+    <input id="password" type="password" name="password" required>
+
+    <label for="confirm_password">Confirm Password </label>
+    <input id="confirm_password" type="password" name="confirm_password" required>
+
+    <fieldset>
+        <legend>Select Gender</legend>
+        <label for="female">Female</label>
+        <input id="female" name="gender" type="radio" value="female" required>
+
+        <label for="male">Male</label>
+        <input id="male" name="gender" type="radio" value="male" required>
+
+        <label for="other">Other</label>
+        <input id="other" name="gender" type="radio" value="other" required>
+    </fieldset>
+
+
+    <label for="dob">DOB</label>
+    <input id="dob" name="dob" type="date">
+
+    <label for="profile-picture">Upload Photo</label>
+    <input id="profile-picture" name="profile_picture" type="file" accept="image/*">
+
+    <input id="terms" type="checkbox" name="terms" required>
+    <label for="terms">I agree to terms</label>
+
+    <button type="submit">Sign Up</button>
+</form>
