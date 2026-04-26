@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta name="description" content="Fill up the form to get newsletter.">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Form Practice</title>
+    <link rel="stylesheet" href="style.css" >
+</head>
+<body>
+<form name="Newsletter Sign Up Form">
+    <label for="name">Name</label>
+    <input id="name" name="name" type="text " placeholder="Full name" required>
+
+    <label for="dob">DOB</label>
+    <input id="dob" name="dob" type="date" placeholder="DOB" required>
+
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" placeholder="Email address" required>
+
+    <fieldset>
+        <legend>Gender</legend>
+        <label for="male">MALE</label>
+        <input id="male" name="gender" value="male" type="radio" required>
+        <label for="female">FEMALE</label>
+        <input id="female" name="gender" value="female" type="radio" required>
+        <label for="other">OTHER</label>
+        <input id="other" name="gender" value="other" type="radio" required>
+
+    </fieldset>
+    <label for="message">Message</label>
+    <input id="message" name="message" type="text" placeholder="Write your message here." >
+    <button type="submit"> Submit</button>
+
+    <section>
+    <table aria-labelledby="information table" border="1">
+        <caption>Info Table</caption>
+        <thead>
+        <tr>
+        <th scope="col">NAME</th>
+        <th scope="col">CLASS</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>Div</td>
+            <td>5</td>
+        </tr>
+        <tr>
+            <td>Rit</td>
+            <td>6</td>
+        </tr>
+        </tbody>
+    </table>
+    </section>
+
+
+</form>
+
+<script src="script.css"></script>
+</body>
+</html>
